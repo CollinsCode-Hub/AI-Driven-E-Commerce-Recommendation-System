@@ -20,5 +20,5 @@ A comprehensive AI-powered recommendation system for e-commerce platforms built 
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/yourusername/ecommerce-recommendation-system.git
+git clone https://github.com/CollinsCode-Hub/ecommerce-recommendation-system.git
 cd ecommerce-recommendation-system
