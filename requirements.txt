@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+plotly
+joblib
+python-dotenv
+pytest
+black
+flake8

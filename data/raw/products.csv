@@ -1,0 +1,501 @@
+product_id,name,category,brand,price,rating,stock,description
+P0001,Tablet 1,Electronics,Adidas,490.56,2.6,50,High-quality tablet from a trusted brand.
+P0002,Perfume 2,Beauty,Google,478.46,1.8,72,High-quality perfume from a trusted brand.
+P0003,Cushion 3,Home,Apple,323.7,2.2,71,High-quality cushion from a trusted brand.
+P0004,Cookbook 4,Books,Sony,25.09,4.9,60,High-quality cookbook from a trusted brand.
+P0005,Cleanser 5,Beauty,Microsoft,465.34,1.1,66,High-quality cleanser from a trusted brand.
+P0006,Action Figure 6,Toys,Samsung,319.95,3.6,75,High-quality action figure from a trusted brand.
+P0007,T-Shirt 7,Clothing,Microsoft,369.2,3.1,93,High-quality t-shirt from a trusted brand.
+P0008,Makeup 8,Beauty,Sony,108.32,5.0,70,High-quality makeup from a trusted brand.
+P0009,Board Game 9,Toys,Sony,371.56,4.3,0,High-quality board game from a trusted brand.
+P0010,Haircare 10,Beauty,Adidas,379.18,4.1,72,High-quality haircare from a trusted brand.
+P0011,Moisturizer 11,Beauty,Nike,353.02,1.4,22,High-quality moisturizer from a trusted brand.
+P0012,Laptop 12,Electronics,Amazon,147.36,3.7,94,High-quality laptop from a trusted brand.
+P0013,Board Game 13,Toys,Sony,279.07,3.5,76,High-quality board game from a trusted brand.
+P0014,Racket 14,Sports,Adidas,478.01,3.1,15,High-quality racket from a trusted brand.
+P0015,T-Shirt 15,Clothing,Google,422.62,2.0,59,High-quality t-shirt from a trusted brand.
+P0016,Jeans 16,Clothing,Samsung,207.41,2.2,33,High-quality jeans from a trusted brand.
+P0017,Makeup 17,Beauty,Microsoft,153.33,1.6,54,High-quality makeup from a trusted brand.
+P0018,Self-Help 18,Books,Google,243.45,1.9,29,High-quality self-help from a trusted brand.
+P0019,Shoes 19,Sports,Adidas,115.17,2.7,24,High-quality shoes from a trusted brand.
+P0020,Board Game 20,Toys,Apple,362.7,4.5,73,High-quality board game from a trusted brand.
+P0021,Sweater 21,Clothing,Microsoft,281.78,3.5,13,High-quality sweater from a trusted brand.
+P0022,Sweater 22,Clothing,Amazon,413.04,4.2,21,High-quality sweater from a trusted brand.
+P0023,Board Game 23,Toys,Nike,80.01,4.1,81,High-quality board game from a trusted brand.
+P0024,Rug 24,Home,Samsung,75.58,3.5,74,High-quality rug from a trusted brand.
+P0025,Headphones 25,Electronics,Apple,165.62,1.0,92,High-quality headphones from a trusted brand.
+P0026,Jeans 26,Clothing,Microsoft,300.81,4.6,87,High-quality jeans from a trusted brand.
+P0027,T-Shirt 27,Clothing,Amazon,130.94,4.0,28,High-quality t-shirt from a trusted brand.
+P0028,Chair 28,Home,Apple,186.51,2.1,26,High-quality chair from a trusted brand.
+P0029,Sweater 29,Clothing,Nike,396.58,4.6,12,High-quality sweater from a trusted brand.
+P0030,Novel 30,Books,Amazon,194.89,4.9,36,High-quality novel from a trusted brand.
+P0031,Laptop 31,Electronics,Google,251.97,2.6,90,High-quality laptop from a trusted brand.
+P0032,Laptop 32,Electronics,Google,91.81,3.9,12,High-quality laptop from a trusted brand.
+P0033,Ball 33,Sports,Microsoft,382.91,4.8,46,High-quality ball from a trusted brand.
+P0034,Smartphone 34,Electronics,Adidas,242.95,3.5,36,High-quality smartphone from a trusted brand.
+P0035,T-Shirt 35,Clothing,Adidas,254.3,2.5,40,High-quality t-shirt from a trusted brand.
+P0036,Textbook 36,Books,Microsoft,190.67,2.5,70,High-quality textbook from a trusted brand.
+P0037,Smartwatch 37,Electronics,Samsung,280.51,2.7,1,High-quality smartwatch from a trusted brand.
+P0038,Smartphone 38,Electronics,Amazon,241.42,4.5,96,High-quality smartphone from a trusted brand.
+P0039,Cushion 39,Home,Google,307.8,2.2,87,High-quality cushion from a trusted brand.
+P0040,Perfume 40,Beauty,Samsung,371.18,4.9,43,High-quality perfume from a trusted brand.
+P0041,Gym Equipment 41,Sports,Microsoft,239.4,3.3,20,High-quality gym equipment from a trusted brand.
+P0042,Chair 42,Home,Sony,336.76,4.3,53,High-quality chair from a trusted brand.
+P0043,Dress 43,Clothing,Nike,58.93,3.8,12,High-quality dress from a trusted brand.
+P0044,Racket 44,Sports,Amazon,357.6,4.8,34,High-quality racket from a trusted brand.
+P0045,Tablet 45,Electronics,Google,171.82,4.6,23,High-quality tablet from a trusted brand.
+P0046,Bike 46,Sports,Apple,482.11,3.1,64,High-quality bike from a trusted brand.
+P0047,Lamp 47,Home,Microsoft,388.73,3.1,57,High-quality lamp from a trusted brand.
+P0048,Chair 48,Home,Amazon,18.3,4.1,93,High-quality chair from a trusted brand.
+P0049,Laptop 49,Electronics,Adidas,140.14,1.1,24,High-quality laptop from a trusted brand.
+P0050,Laptop 50,Electronics,Google,180.57,2.5,15,High-quality laptop from a trusted brand.
+P0051,Self-Help 51,Books,Nike,278.71,4.5,50,High-quality self-help from a trusted brand.
+P0052,Tablet 52,Electronics,Microsoft,393.77,4.1,71,High-quality tablet from a trusted brand.
+P0053,Bike 53,Sports,Nike,450.73,3.8,28,High-quality bike from a trusted brand.
+P0054,Jeans 54,Clothing,Nike,241.97,1.2,43,High-quality jeans from a trusted brand.
+P0055,Sweater 55,Clothing,Samsung,495.2,2.0,55,High-quality sweater from a trusted brand.
+P0056,Table 56,Home,Sony,481.76,1.3,16,High-quality table from a trusted brand.
+P0057,Textbook 57,Books,Nike,313.67,4.6,24,High-quality textbook from a trusted brand.
+P0058,Jacket 58,Clothing,Adidas,145.36,4.9,71,High-quality jacket from a trusted brand.
+P0059,Lamp 59,Home,Sony,137.35,2.4,51,High-quality lamp from a trusted brand.
+P0060,Puzzle 60,Toys,Amazon,240.29,4.6,45,High-quality puzzle from a trusted brand.
+P0061,Jeans 61,Clothing,Apple,466.0,3.0,74,High-quality jeans from a trusted brand.
+P0062,Doll 62,Toys,Samsung,157.94,4.0,95,High-quality doll from a trusted brand.
+P0063,Racket 63,Sports,Adidas,481.53,3.5,61,High-quality racket from a trusted brand.
+P0064,Action Figure 64,Toys,Samsung,277.96,1.7,94,High-quality action figure from a trusted brand.
+P0065,Board Game 65,Toys,Amazon,433.34,2.9,32,High-quality board game from a trusted brand.
+P0066,Tablet 66,Electronics,Adidas,268.34,2.6,69,High-quality tablet from a trusted brand.
+P0067,Headphones 67,Electronics,Sony,254.14,2.6,58,High-quality headphones from a trusted brand.
+P0068,Shoes 68,Clothing,Apple,117.37,2.8,17,High-quality shoes from a trusted brand.
+P0069,Textbook 69,Books,Samsung,16.95,4.3,28,High-quality textbook from a trusted brand.
+P0070,Self-Help 70,Books,Samsung,352.17,2.6,79,High-quality self-help from a trusted brand.
+P0071,Jeans 71,Clothing,Google,202.47,4.4,93,High-quality jeans from a trusted brand.
+P0072,Rug 72,Home,Apple,234.53,4.1,83,High-quality rug from a trusted brand.
+P0073,Shoes 73,Clothing,Adidas,254.46,1.0,73,High-quality shoes from a trusted brand.
+P0074,Cushion 74,Home,Nike,463.84,1.9,42,High-quality cushion from a trusted brand.
+P0075,Racket 75,Sports,Nike,97.17,3.1,47,High-quality racket from a trusted brand.
+P0076,Self-Help 76,Books,Sony,24.29,2.9,12,High-quality self-help from a trusted brand.
+P0077,Racket 77,Sports,Nike,151.55,2.6,26,High-quality racket from a trusted brand.
+P0078,Jacket 78,Clothing,Apple,32.01,4.0,66,High-quality jacket from a trusted brand.
+P0079,Lamp 79,Home,Adidas,25.98,1.2,90,High-quality lamp from a trusted brand.
+P0080,Shoes 80,Clothing,Apple,395.9,2.0,83,High-quality shoes from a trusted brand.
+P0081,Bike 81,Sports,Samsung,331.75,2.0,57,High-quality bike from a trusted brand.
+P0082,Dress 82,Clothing,Nike,59.88,3.0,74,High-quality dress from a trusted brand.
+P0083,Smartphone 83,Electronics,Adidas,27.65,1.7,97,High-quality smartphone from a trusted brand.
+P0084,Ball 84,Sports,Adidas,221.38,3.9,55,High-quality ball from a trusted brand.
+P0085,Self-Help 85,Books,Sony,169.91,4.4,59,High-quality self-help from a trusted brand.
+P0086,Cleanser 86,Beauty,Microsoft,206.46,4.1,22,High-quality cleanser from a trusted brand.
+P0087,Sweater 87,Clothing,Google,276.81,1.8,7,High-quality sweater from a trusted brand.
+P0088,Tablet 88,Electronics,Microsoft,428.96,1.8,90,High-quality tablet from a trusted brand.
+P0089,Table 89,Home,Google,440.95,2.8,23,High-quality table from a trusted brand.
+P0090,Self-Help 90,Books,Nike,349.87,4.1,3,High-quality self-help from a trusted brand.
+P0091,Textbook 91,Books,Apple,237.01,1.2,22,High-quality textbook from a trusted brand.
+P0092,Shoes 92,Sports,Google,72.65,4.1,56,High-quality shoes from a trusted brand.
+P0093,Ball 93,Sports,Nike,266.03,1.2,9,High-quality ball from a trusted brand.
+P0094,Haircare 94,Beauty,Adidas,224.37,4.5,85,High-quality haircare from a trusted brand.
+P0095,Perfume 95,Beauty,Nike,161.94,3.9,35,High-quality perfume from a trusted brand.
+P0096,Moisturizer 96,Beauty,Adidas,381.94,3.4,29,High-quality moisturizer from a trusted brand.
+P0097,Doll 97,Toys,Apple,133.88,2.1,56,High-quality doll from a trusted brand.
+P0098,Puzzle 98,Toys,Sony,499.78,2.6,15,High-quality puzzle from a trusted brand.
+P0099,Doll 99,Toys,Amazon,299.41,3.6,58,High-quality doll from a trusted brand.
+P0100,Cleanser 100,Beauty,Samsung,20.13,2.1,8,High-quality cleanser from a trusted brand.
+P0101,Tablet 101,Electronics,Microsoft,30.79,2.1,67,High-quality tablet from a trusted brand.
+P0102,Sofa 102,Home,Sony,381.91,1.4,64,High-quality sofa from a trusted brand.
+P0103,Moisturizer 103,Beauty,Sony,190.95,4.7,87,High-quality moisturizer from a trusted brand.
+P0104,Jacket 104,Clothing,Amazon,461.29,3.8,38,High-quality jacket from a trusted brand.
+P0105,Ball 105,Sports,Apple,25.12,1.2,72,High-quality ball from a trusted brand.
+P0106,Gym Equipment 106,Sports,Nike,87.09,1.5,48,High-quality gym equipment from a trusted brand.
+P0107,Cushion 107,Home,Google,279.16,2.2,89,High-quality cushion from a trusted brand.
+P0108,Perfume 108,Beauty,Microsoft,199.75,4.6,82,High-quality perfume from a trusted brand.
+P0109,Biography 109,Books,Sony,15.59,3.8,13,High-quality biography from a trusted brand.
+P0110,Dress 110,Clothing,Google,125.14,3.8,82,High-quality dress from a trusted brand.
+P0111,Doll 111,Toys,Apple,483.85,1.2,64,High-quality doll from a trusted brand.
+P0112,Bike 112,Sports,Microsoft,432.69,1.7,63,High-quality bike from a trusted brand.
+P0113,Board Game 113,Toys,Sony,204.31,1.5,73,High-quality board game from a trusted brand.
+P0114,Headphones 114,Electronics,Google,161.8,2.2,21,High-quality headphones from a trusted brand.
+P0115,Novel 115,Books,Adidas,44.74,2.3,66,High-quality novel from a trusted brand.
+P0116,Jacket 116,Clothing,Sony,15.96,3.7,96,High-quality jacket from a trusted brand.
+P0117,Headphones 117,Electronics,Amazon,201.43,1.8,11,High-quality headphones from a trusted brand.
+P0118,Smartphone 118,Electronics,Adidas,369.02,2.6,58,High-quality smartphone from a trusted brand.
+P0119,Laptop 119,Electronics,Microsoft,173.4,3.7,65,High-quality laptop from a trusted brand.
+P0120,Board Game 120,Toys,Google,472.78,3.6,53,High-quality board game from a trusted brand.
+P0121,Makeup 121,Beauty,Microsoft,377.96,1.4,28,High-quality makeup from a trusted brand.
+P0122,Jeans 122,Clothing,Apple,490.38,1.3,28,High-quality jeans from a trusted brand.
+P0123,T-Shirt 123,Clothing,Samsung,485.63,1.5,61,High-quality t-shirt from a trusted brand.
+P0124,Smartwatch 124,Electronics,Samsung,355.23,2.7,90,High-quality smartwatch from a trusted brand.
+P0125,Headphones 125,Electronics,Google,139.5,1.8,88,High-quality headphones from a trusted brand.
+P0126,Textbook 126,Books,Nike,279.31,3.8,25,High-quality textbook from a trusted brand.
+P0127,Cookbook 127,Books,Adidas,463.51,1.3,40,High-quality cookbook from a trusted brand.
+P0128,Puzzle 128,Toys,Nike,234.43,1.4,65,High-quality puzzle from a trusted brand.
+P0129,Doll 129,Toys,Samsung,354.86,2.5,26,High-quality doll from a trusted brand.
+P0130,T-Shirt 130,Clothing,Apple,339.31,3.3,58,High-quality t-shirt from a trusted brand.
+P0131,Chair 131,Home,Nike,10.99,1.7,82,High-quality chair from a trusted brand.
+P0132,T-Shirt 132,Clothing,Samsung,310.01,1.9,50,High-quality t-shirt from a trusted brand.
+P0133,Bike 133,Sports,Microsoft,297.92,3.8,24,High-quality bike from a trusted brand.
+P0134,Gym Equipment 134,Sports,Apple,17.54,3.3,48,High-quality gym equipment from a trusted brand.
+P0135,Headphones 135,Electronics,Sony,479.21,2.6,45,High-quality headphones from a trusted brand.
+P0136,Shoes 136,Clothing,Microsoft,335.85,3.0,26,High-quality shoes from a trusted brand.
+P0137,Action Figure 137,Toys,Sony,446.13,1.3,24,High-quality action figure from a trusted brand.
+P0138,Lamp 138,Home,Adidas,261.24,2.8,18,High-quality lamp from a trusted brand.
+P0139,Sofa 139,Home,Sony,322.47,2.0,83,High-quality sofa from a trusted brand.
+P0140,Ball 140,Sports,Adidas,439.96,4.0,46,High-quality ball from a trusted brand.
+P0141,Moisturizer 141,Beauty,Apple,17.75,1.3,33,High-quality moisturizer from a trusted brand.
+P0142,Self-Help 142,Books,Samsung,369.04,3.4,74,High-quality self-help from a trusted brand.
+P0143,Shoes 143,Clothing,Microsoft,173.19,4.5,18,High-quality shoes from a trusted brand.
+P0144,Chair 144,Home,Google,276.68,1.8,73,High-quality chair from a trusted brand.
+P0145,Doll 145,Toys,Google,371.58,3.1,50,High-quality doll from a trusted brand.
+P0146,Action Figure 146,Toys,Apple,461.18,3.3,88,High-quality action figure from a trusted brand.
+P0147,Moisturizer 147,Beauty,Nike,190.54,4.6,8,High-quality moisturizer from a trusted brand.
+P0148,Jacket 148,Clothing,Adidas,211.56,4.5,59,High-quality jacket from a trusted brand.
+P0149,Action Figure 149,Toys,Microsoft,226.85,3.6,36,High-quality action figure from a trusted brand.
+P0150,Perfume 150,Beauty,Samsung,414.12,2.2,10,High-quality perfume from a trusted brand.
+P0151,T-Shirt 151,Clothing,Adidas,157.51,3.0,60,High-quality t-shirt from a trusted brand.
+P0152,Biography 152,Books,Nike,61.64,4.1,77,High-quality biography from a trusted brand.
+P0153,Action Figure 153,Toys,Apple,137.52,1.6,28,High-quality action figure from a trusted brand.
+P0154,Ball 154,Sports,Samsung,471.84,4.0,66,High-quality ball from a trusted brand.
+P0155,Gym Equipment 155,Sports,Sony,64.11,2.2,67,High-quality gym equipment from a trusted brand.
+P0156,Lamp 156,Home,Sony,262.35,3.1,20,High-quality lamp from a trusted brand.
+P0157,Racket 157,Sports,Nike,437.59,4.3,45,High-quality racket from a trusted brand.
+P0158,Haircare 158,Beauty,Nike,319.79,2.5,57,High-quality haircare from a trusted brand.
+P0159,Moisturizer 159,Beauty,Apple,60.26,2.6,34,High-quality moisturizer from a trusted brand.
+P0160,Moisturizer 160,Beauty,Amazon,399.3,4.5,75,High-quality moisturizer from a trusted brand.
+P0161,Makeup 161,Beauty,Amazon,225.21,3.4,28,High-quality makeup from a trusted brand.
+P0162,Haircare 162,Beauty,Google,97.83,3.8,22,High-quality haircare from a trusted brand.
+P0163,Ball 163,Sports,Google,10.98,3.9,5,High-quality ball from a trusted brand.
+P0164,Table 164,Home,Amazon,89.07,1.3,80,High-quality table from a trusted brand.
+P0165,Board Game 165,Toys,Microsoft,446.52,2.0,9,High-quality board game from a trusted brand.
+P0166,Perfume 166,Beauty,Sony,118.96,3.1,27,High-quality perfume from a trusted brand.
+P0167,Cookbook 167,Books,Amazon,117.58,4.8,71,High-quality cookbook from a trusted brand.
+P0168,Self-Help 168,Books,Apple,213.73,2.7,18,High-quality self-help from a trusted brand.
+P0169,Textbook 169,Books,Microsoft,354.05,1.7,49,High-quality textbook from a trusted brand.
+P0170,Jacket 170,Clothing,Adidas,436.56,3.5,47,High-quality jacket from a trusted brand.
+P0171,Haircare 171,Beauty,Microsoft,306.76,1.5,28,High-quality haircare from a trusted brand.
+P0172,Cleanser 172,Beauty,Apple,111.06,2.6,48,High-quality cleanser from a trusted brand.
+P0173,Textbook 173,Books,Apple,476.21,4.1,61,High-quality textbook from a trusted brand.
+P0174,Tablet 174,Electronics,Apple,339.89,2.6,28,High-quality tablet from a trusted brand.
+P0175,Bike 175,Sports,Microsoft,360.17,4.5,53,High-quality bike from a trusted brand.
+P0176,Sofa 176,Home,Microsoft,378.79,2.9,85,High-quality sofa from a trusted brand.
+P0177,Tablet 177,Electronics,Nike,173.48,4.2,77,High-quality tablet from a trusted brand.
+P0178,Bike 178,Sports,Sony,428.94,4.5,2,High-quality bike from a trusted brand.
+P0179,Self-Help 179,Books,Amazon,200.03,4.2,50,High-quality self-help from a trusted brand.
+P0180,Shoes 180,Clothing,Amazon,200.81,3.2,35,High-quality shoes from a trusted brand.
+P0181,Perfume 181,Beauty,Nike,327.68,1.3,65,High-quality perfume from a trusted brand.
+P0182,Shoes 182,Sports,Amazon,222.4,5.0,92,High-quality shoes from a trusted brand.
+P0183,Cookbook 183,Books,Sony,181.76,2.5,58,High-quality cookbook from a trusted brand.
+P0184,Perfume 184,Beauty,Sony,191.05,1.2,94,High-quality perfume from a trusted brand.
+P0185,Cookbook 185,Books,Amazon,116.66,3.6,48,High-quality cookbook from a trusted brand.
+P0186,Headphones 186,Electronics,Google,404.2,4.1,78,High-quality headphones from a trusted brand.
+P0187,Headphones 187,Electronics,Microsoft,218.77,3.2,44,High-quality headphones from a trusted brand.
+P0188,Board Game 188,Toys,Microsoft,263.82,1.6,82,High-quality board game from a trusted brand.
+P0189,Cushion 189,Home,Sony,93.24,1.8,91,High-quality cushion from a trusted brand.
+P0190,Doll 190,Toys,Samsung,455.03,4.0,2,High-quality doll from a trusted brand.
+P0191,Racket 191,Sports,Nike,427.77,3.2,61,High-quality racket from a trusted brand.
+P0192,Sweater 192,Clothing,Samsung,213.34,3.9,15,High-quality sweater from a trusted brand.
+P0193,Novel 193,Books,Microsoft,303.89,4.4,93,High-quality novel from a trusted brand.
+P0194,Table 194,Home,Nike,375.42,3.2,89,High-quality table from a trusted brand.
+P0195,Jeans 195,Clothing,Nike,227.49,2.8,61,High-quality jeans from a trusted brand.
+P0196,Smartphone 196,Electronics,Google,322.01,4.0,60,High-quality smartphone from a trusted brand.
+P0197,Smartwatch 197,Electronics,Microsoft,103.55,3.8,12,High-quality smartwatch from a trusted brand.
+P0198,Biography 198,Books,Google,139.67,3.6,78,High-quality biography from a trusted brand.
+P0199,Perfume 199,Beauty,Microsoft,382.82,1.8,83,High-quality perfume from a trusted brand.
+P0200,Dress 200,Clothing,Nike,190.49,2.7,0,High-quality dress from a trusted brand.
+P0201,Shoes 201,Sports,Adidas,445.35,4.3,59,High-quality shoes from a trusted brand.
+P0202,Action Figure 202,Toys,Microsoft,168.28,4.6,58,High-quality action figure from a trusted brand.
+P0203,Haircare 203,Beauty,Google,498.12,4.3,1,High-quality haircare from a trusted brand.
+P0204,Novel 204,Books,Amazon,356.35,4.9,26,High-quality novel from a trusted brand.
+P0205,Lamp 205,Home,Sony,467.45,4.2,60,High-quality lamp from a trusted brand.
+P0206,Jacket 206,Clothing,Adidas,238.25,3.3,15,High-quality jacket from a trusted brand.
+P0207,Shoes 207,Sports,Apple,480.97,4.6,20,High-quality shoes from a trusted brand.
+P0208,Cookbook 208,Books,Amazon,163.26,3.6,34,High-quality cookbook from a trusted brand.
+P0209,Action Figure 209,Toys,Google,384.53,3.5,95,High-quality action figure from a trusted brand.
+P0210,Chair 210,Home,Samsung,286.06,3.5,84,High-quality chair from a trusted brand.
+P0211,Racket 211,Sports,Sony,294.67,5.0,18,High-quality racket from a trusted brand.
+P0212,Textbook 212,Books,Samsung,77.83,3.3,47,High-quality textbook from a trusted brand.
+P0213,Cookbook 213,Books,Amazon,192.03,3.5,62,High-quality cookbook from a trusted brand.
+P0214,Self-Help 214,Books,Sony,227.1,3.0,41,High-quality self-help from a trusted brand.
+P0215,Rug 215,Home,Apple,256.96,4.8,60,High-quality rug from a trusted brand.
+P0216,Jacket 216,Clothing,Google,433.18,1.4,74,High-quality jacket from a trusted brand.
+P0217,Gym Equipment 217,Sports,Adidas,36.65,3.6,88,High-quality gym equipment from a trusted brand.
+P0218,Laptop 218,Electronics,Amazon,86.54,3.5,3,High-quality laptop from a trusted brand.
+P0219,Headphones 219,Electronics,Amazon,233.03,3.7,92,High-quality headphones from a trusted brand.
+P0220,Action Figure 220,Toys,Samsung,19.38,4.1,58,High-quality action figure from a trusted brand.
+P0221,Biography 221,Books,Microsoft,403.38,4.8,2,High-quality biography from a trusted brand.
+P0222,Table 222,Home,Amazon,441.99,3.3,48,High-quality table from a trusted brand.
+P0223,Action Figure 223,Toys,Nike,48.49,4.0,39,High-quality action figure from a trusted brand.
+P0224,Biography 224,Books,Microsoft,42.6,1.9,80,High-quality biography from a trusted brand.
+P0225,Lamp 225,Home,Google,442.63,3.6,6,High-quality lamp from a trusted brand.
+P0226,Bike 226,Sports,Google,344.89,2.5,86,High-quality bike from a trusted brand.
+P0227,Moisturizer 227,Beauty,Sony,108.27,1.9,80,High-quality moisturizer from a trusted brand.
+P0228,Moisturizer 228,Beauty,Microsoft,470.98,4.1,19,High-quality moisturizer from a trusted brand.
+P0229,Cushion 229,Home,Google,204.02,3.7,41,High-quality cushion from a trusted brand.
+P0230,Doll 230,Toys,Sony,280.42,4.2,70,High-quality doll from a trusted brand.
+P0231,Table 231,Home,Samsung,242.73,1.2,87,High-quality table from a trusted brand.
+P0232,Sweater 232,Clothing,Google,82.17,4.9,39,High-quality sweater from a trusted brand.
+P0233,Chair 233,Home,Amazon,318.98,1.9,55,High-quality chair from a trusted brand.
+P0234,Table 234,Home,Google,189.14,2.4,12,High-quality table from a trusted brand.
+P0235,Cushion 235,Home,Samsung,406.42,1.6,63,High-quality cushion from a trusted brand.
+P0236,Board Game 236,Toys,Microsoft,85.91,1.3,1,High-quality board game from a trusted brand.
+P0237,Makeup 237,Beauty,Nike,312.44,1.6,63,High-quality makeup from a trusted brand.
+P0238,Action Figure 238,Toys,Microsoft,158.78,2.2,43,High-quality action figure from a trusted brand.
+P0239,Rug 239,Home,Google,50.31,2.8,94,High-quality rug from a trusted brand.
+P0240,T-Shirt 240,Clothing,Google,37.92,2.7,8,High-quality t-shirt from a trusted brand.
+P0241,Doll 241,Toys,Apple,291.4,3.7,39,High-quality doll from a trusted brand.
+P0242,Laptop 242,Electronics,Google,32.03,1.5,12,High-quality laptop from a trusted brand.
+P0243,Smartphone 243,Electronics,Microsoft,192.02,1.8,81,High-quality smartphone from a trusted brand.
+P0244,Ball 244,Sports,Google,284.19,3.7,59,High-quality ball from a trusted brand.
+P0245,Moisturizer 245,Beauty,Sony,401.86,1.5,38,High-quality moisturizer from a trusted brand.
+P0246,Chair 246,Home,Apple,261.79,4.6,80,High-quality chair from a trusted brand.
+P0247,Smartwatch 247,Electronics,Amazon,288.19,3.3,89,High-quality smartwatch from a trusted brand.
+P0248,Board Game 248,Toys,Amazon,122.62,3.2,24,High-quality board game from a trusted brand.
+P0249,Bike 249,Sports,Amazon,74.51,4.4,52,High-quality bike from a trusted brand.
+P0250,Board Game 250,Toys,Nike,250.47,2.6,79,High-quality board game from a trusted brand.
+P0251,Puzzle 251,Toys,Adidas,292.54,3.2,61,High-quality puzzle from a trusted brand.
+P0252,Tablet 252,Electronics,Samsung,190.02,1.3,48,High-quality tablet from a trusted brand.
+P0253,Self-Help 253,Books,Google,175.45,5.0,40,High-quality self-help from a trusted brand.
+P0254,Haircare 254,Beauty,Samsung,265.76,3.4,3,High-quality haircare from a trusted brand.
+P0255,Shoes 255,Sports,Google,304.14,1.2,76,High-quality shoes from a trusted brand.
+P0256,Headphones 256,Electronics,Apple,281.63,1.8,23,High-quality headphones from a trusted brand.
+P0257,Jeans 257,Clothing,Sony,29.63,2.2,7,High-quality jeans from a trusted brand.
+P0258,Textbook 258,Books,Google,455.13,2.9,27,High-quality textbook from a trusted brand.
+P0259,Smartwatch 259,Electronics,Microsoft,311.47,4.0,16,High-quality smartwatch from a trusted brand.
+P0260,Board Game 260,Toys,Adidas,387.03,2.6,93,High-quality board game from a trusted brand.
+P0261,Dress 261,Clothing,Sony,24.93,1.8,54,High-quality dress from a trusted brand.
+P0262,Tablet 262,Electronics,Nike,338.32,2.9,94,High-quality tablet from a trusted brand.
+P0263,Gym Equipment 263,Sports,Amazon,280.07,2.8,53,High-quality gym equipment from a trusted brand.
+P0264,Moisturizer 264,Beauty,Nike,22.24,2.8,8,High-quality moisturizer from a trusted brand.
+P0265,Perfume 265,Beauty,Apple,388.96,4.7,7,High-quality perfume from a trusted brand.
+P0266,Biography 266,Books,Apple,309.28,1.8,10,High-quality biography from a trusted brand.
+P0267,Makeup 267,Beauty,Google,388.66,1.9,92,High-quality makeup from a trusted brand.
+P0268,Shoes 268,Sports,Microsoft,465.28,2.5,49,High-quality shoes from a trusted brand.
+P0269,Doll 269,Toys,Adidas,415.16,3.1,48,High-quality doll from a trusted brand.
+P0270,Cookbook 270,Books,Sony,153.33,2.3,65,High-quality cookbook from a trusted brand.
+P0271,Makeup 271,Beauty,Google,140.09,3.4,18,High-quality makeup from a trusted brand.
+P0272,Puzzle 272,Toys,Samsung,313.61,3.4,67,High-quality puzzle from a trusted brand.
+P0273,Action Figure 273,Toys,Apple,147.99,4.9,51,High-quality action figure from a trusted brand.
+P0274,T-Shirt 274,Clothing,Apple,179.97,2.7,82,High-quality t-shirt from a trusted brand.
+P0275,Sweater 275,Clothing,Sony,79.71,2.3,27,High-quality sweater from a trusted brand.
+P0276,Laptop 276,Electronics,Samsung,495.93,3.2,75,High-quality laptop from a trusted brand.
+P0277,Sweater 277,Clothing,Amazon,40.29,1.4,15,High-quality sweater from a trusted brand.
+P0278,Rug 278,Home,Adidas,228.89,3.0,23,High-quality rug from a trusted brand.
+P0279,Action Figure 279,Toys,Samsung,453.34,3.6,9,High-quality action figure from a trusted brand.
+P0280,Cookbook 280,Books,Microsoft,410.53,4.0,79,High-quality cookbook from a trusted brand.
+P0281,Tablet 281,Electronics,Nike,433.83,2.0,46,High-quality tablet from a trusted brand.
+P0282,Jeans 282,Clothing,Nike,381.16,2.2,47,High-quality jeans from a trusted brand.
+P0283,Moisturizer 283,Beauty,Amazon,103.4,1.7,20,High-quality moisturizer from a trusted brand.
+P0284,Headphones 284,Electronics,Apple,413.02,1.7,96,High-quality headphones from a trusted brand.
+P0285,Rug 285,Home,Adidas,251.48,2.2,51,High-quality rug from a trusted brand.
+P0286,Moisturizer 286,Beauty,Adidas,295.97,2.6,69,High-quality moisturizer from a trusted brand.
+P0287,Tablet 287,Electronics,Microsoft,116.78,1.1,90,High-quality tablet from a trusted brand.
+P0288,Dress 288,Clothing,Nike,437.78,3.1,63,High-quality dress from a trusted brand.
+P0289,Textbook 289,Books,Samsung,170.13,1.0,74,High-quality textbook from a trusted brand.
+P0290,Shoes 290,Sports,Samsung,292.66,2.9,55,High-quality shoes from a trusted brand.
+P0291,Self-Help 291,Books,Amazon,115.2,1.3,1,High-quality self-help from a trusted brand.
+P0292,Headphones 292,Electronics,Sony,332.77,3.1,75,High-quality headphones from a trusted brand.
+P0293,Cleanser 293,Beauty,Adidas,288.31,2.2,60,High-quality cleanser from a trusted brand.
+P0294,Gym Equipment 294,Sports,Samsung,398.85,1.1,57,High-quality gym equipment from a trusted brand.
+P0295,Racket 295,Sports,Google,66.69,1.1,0,High-quality racket from a trusted brand.
+P0296,Haircare 296,Beauty,Google,291.47,1.6,53,High-quality haircare from a trusted brand.
+P0297,Dress 297,Clothing,Google,412.14,2.9,79,High-quality dress from a trusted brand.
+P0298,Board Game 298,Toys,Apple,170.81,1.8,16,High-quality board game from a trusted brand.
+P0299,Doll 299,Toys,Microsoft,246.24,4.4,13,High-quality doll from a trusted brand.
+P0300,Haircare 300,Beauty,Google,413.58,2.5,30,High-quality haircare from a trusted brand.
+P0301,Bike 301,Sports,Nike,68.14,4.7,48,High-quality bike from a trusted brand.
+P0302,Moisturizer 302,Beauty,Samsung,26.0,2.9,19,High-quality moisturizer from a trusted brand.
+P0303,Action Figure 303,Toys,Sony,331.64,4.9,16,High-quality action figure from a trusted brand.
+P0304,Smartwatch 304,Electronics,Google,214.66,1.5,18,High-quality smartwatch from a trusted brand.
+P0305,Makeup 305,Beauty,Google,334.27,1.3,18,High-quality makeup from a trusted brand.
+P0306,Lamp 306,Home,Sony,207.57,4.3,23,High-quality lamp from a trusted brand.
+P0307,Shoes 307,Sports,Apple,450.64,4.8,98,High-quality shoes from a trusted brand.
+P0308,Cushion 308,Home,Amazon,341.15,3.6,78,High-quality cushion from a trusted brand.
+P0309,Perfume 309,Beauty,Microsoft,86.84,4.3,61,High-quality perfume from a trusted brand.
+P0310,Cushion 310,Home,Samsung,92.42,4.5,30,High-quality cushion from a trusted brand.
+P0311,Cookbook 311,Books,Google,479.48,1.9,7,High-quality cookbook from a trusted brand.
+P0312,Perfume 312,Beauty,Sony,196.01,2.3,79,High-quality perfume from a trusted brand.
+P0313,Textbook 313,Books,Amazon,270.33,3.7,92,High-quality textbook from a trusted brand.
+P0314,Perfume 314,Beauty,Samsung,413.99,1.6,68,High-quality perfume from a trusted brand.
+P0315,Action Figure 315,Toys,Microsoft,423.89,2.7,3,High-quality action figure from a trusted brand.
+P0316,Racket 316,Sports,Samsung,132.26,3.2,72,High-quality racket from a trusted brand.
+P0317,Racket 317,Sports,Nike,115.45,4.5,62,High-quality racket from a trusted brand.
+P0318,Textbook 318,Books,Sony,359.29,3.8,62,High-quality textbook from a trusted brand.
+P0319,Sofa 319,Home,Apple,113.33,4.4,69,High-quality sofa from a trusted brand.
+P0320,Novel 320,Books,Nike,197.3,3.5,76,High-quality novel from a trusted brand.
+P0321,Textbook 321,Books,Sony,498.84,1.8,13,High-quality textbook from a trusted brand.
+P0322,Laptop 322,Electronics,Apple,159.2,1.8,73,High-quality laptop from a trusted brand.
+P0323,Self-Help 323,Books,Google,215.73,3.0,86,High-quality self-help from a trusted brand.
+P0324,Doll 324,Toys,Nike,73.95,3.3,24,High-quality doll from a trusted brand.
+P0325,Shoes 325,Clothing,Samsung,51.22,2.6,40,High-quality shoes from a trusted brand.
+P0326,Tablet 326,Electronics,Nike,174.46,1.3,74,High-quality tablet from a trusted brand.
+P0327,Self-Help 327,Books,Adidas,474.64,2.2,80,High-quality self-help from a trusted brand.
+P0328,Puzzle 328,Toys,Samsung,463.97,2.7,53,High-quality puzzle from a trusted brand.
+P0329,Cookbook 329,Books,Microsoft,291.24,2.6,58,High-quality cookbook from a trusted brand.
+P0330,Shoes 330,Clothing,Apple,395.81,2.2,47,High-quality shoes from a trusted brand.
+P0331,Sweater 331,Clothing,Nike,204.87,4.9,1,High-quality sweater from a trusted brand.
+P0332,Jacket 332,Clothing,Sony,357.63,2.1,6,High-quality jacket from a trusted brand.
+P0333,Perfume 333,Beauty,Nike,211.14,1.7,62,High-quality perfume from a trusted brand.
+P0334,Ball 334,Sports,Microsoft,137.1,1.4,89,High-quality ball from a trusted brand.
+P0335,Lamp 335,Home,Amazon,175.35,4.5,29,High-quality lamp from a trusted brand.
+P0336,Cleanser 336,Beauty,Google,35.13,3.0,36,High-quality cleanser from a trusted brand.
+P0337,Bike 337,Sports,Google,203.34,3.1,18,High-quality bike from a trusted brand.
+P0338,Racket 338,Sports,Adidas,404.66,4.0,28,High-quality racket from a trusted brand.
+P0339,Sofa 339,Home,Amazon,179.81,2.6,95,High-quality sofa from a trusted brand.
+P0340,Dress 340,Clothing,Amazon,26.99,2.6,86,High-quality dress from a trusted brand.
+P0341,Dress 341,Clothing,Sony,324.34,2.0,21,High-quality dress from a trusted brand.
+P0342,Lamp 342,Home,Google,155.67,1.9,18,High-quality lamp from a trusted brand.
+P0343,Action Figure 343,Toys,Nike,339.47,4.3,8,High-quality action figure from a trusted brand.
+P0344,Table 344,Home,Samsung,32.19,3.6,74,High-quality table from a trusted brand.
+P0345,Racket 345,Sports,Nike,142.62,1.3,41,High-quality racket from a trusted brand.
+P0346,Laptop 346,Electronics,Google,494.33,4.9,93,High-quality laptop from a trusted brand.
+P0347,Makeup 347,Beauty,Apple,258.47,3.6,94,High-quality makeup from a trusted brand.
+P0348,Racket 348,Sports,Sony,211.48,2.7,59,High-quality racket from a trusted brand.
+P0349,Smartwatch 349,Electronics,Google,347.65,4.3,84,High-quality smartwatch from a trusted brand.
+P0350,Table 350,Home,Google,411.01,1.2,96,High-quality table from a trusted brand.
+P0351,Biography 351,Books,Microsoft,154.09,1.8,70,High-quality biography from a trusted brand.
+P0352,Jeans 352,Clothing,Microsoft,260.7,1.2,74,High-quality jeans from a trusted brand.
+P0353,Jacket 353,Clothing,Sony,424.97,2.3,26,High-quality jacket from a trusted brand.
+P0354,Laptop 354,Electronics,Apple,344.44,3.3,29,High-quality laptop from a trusted brand.
+P0355,Rug 355,Home,Nike,386.6,1.9,59,High-quality rug from a trusted brand.
+P0356,T-Shirt 356,Clothing,Adidas,333.96,3.6,46,High-quality t-shirt from a trusted brand.
+P0357,Shoes 357,Sports,Amazon,69.78,3.8,26,High-quality shoes from a trusted brand.
+P0358,Laptop 358,Electronics,Microsoft,244.48,4.7,39,High-quality laptop from a trusted brand.
+P0359,Headphones 359,Electronics,Samsung,16.7,1.3,97,High-quality headphones from a trusted brand.
+P0360,Lamp 360,Home,Samsung,218.94,3.2,23,High-quality lamp from a trusted brand.
+P0361,Board Game 361,Toys,Samsung,335.27,4.9,28,High-quality board game from a trusted brand.
+P0362,Perfume 362,Beauty,Adidas,292.67,3.3,23,High-quality perfume from a trusted brand.
+P0363,Racket 363,Sports,Amazon,54.04,3.4,13,High-quality racket from a trusted brand.
+P0364,Jeans 364,Clothing,Nike,83.84,4.4,44,High-quality jeans from a trusted brand.
+P0365,Rug 365,Home,Amazon,394.54,5.0,55,High-quality rug from a trusted brand.
+P0366,Smartphone 366,Electronics,Adidas,343.02,4.8,66,High-quality smartphone from a trusted brand.
+P0367,Haircare 367,Beauty,Sony,50.02,4.7,20,High-quality haircare from a trusted brand.
+P0368,Biography 368,Books,Microsoft,452.33,4.3,60,High-quality biography from a trusted brand.
+P0369,Perfume 369,Beauty,Apple,417.44,4.7,97,High-quality perfume from a trusted brand.
+P0370,Shoes 370,Sports,Sony,206.99,3.9,77,High-quality shoes from a trusted brand.
+P0371,Makeup 371,Beauty,Apple,16.68,2.3,91,High-quality makeup from a trusted brand.
+P0372,Self-Help 372,Books,Sony,413.57,4.6,28,High-quality self-help from a trusted brand.
+P0373,Board Game 373,Toys,Apple,198.18,3.7,68,High-quality board game from a trusted brand.
+P0374,Chair 374,Home,Apple,201.05,2.9,43,High-quality chair from a trusted brand.
+P0375,Makeup 375,Beauty,Google,493.79,2.8,28,High-quality makeup from a trusted brand.
+P0376,Action Figure 376,Toys,Microsoft,497.83,3.3,64,High-quality action figure from a trusted brand.
+P0377,Cleanser 377,Beauty,Adidas,159.81,2.6,28,High-quality cleanser from a trusted brand.
+P0378,Rug 378,Home,Microsoft,164.47,1.5,2,High-quality rug from a trusted brand.
+P0379,Chair 379,Home,Adidas,293.46,3.8,19,High-quality chair from a trusted brand.
+P0380,Headphones 380,Electronics,Sony,254.98,3.9,44,High-quality headphones from a trusted brand.
+P0381,Self-Help 381,Books,Adidas,22.59,2.1,51,High-quality self-help from a trusted brand.
+P0382,Haircare 382,Beauty,Adidas,426.48,1.8,71,High-quality haircare from a trusted brand.
+P0383,Jeans 383,Clothing,Microsoft,148.31,2.2,76,High-quality jeans from a trusted brand.
+P0384,Sofa 384,Home,Nike,329.43,4.3,50,High-quality sofa from a trusted brand.
+P0385,Rug 385,Home,Sony,322.51,4.3,37,High-quality rug from a trusted brand.
+P0386,Jacket 386,Clothing,Sony,347.76,2.0,41,High-quality jacket from a trusted brand.
+P0387,Sofa 387,Home,Sony,406.86,3.3,46,High-quality sofa from a trusted brand.
+P0388,Makeup 388,Beauty,Google,238.43,1.8,25,High-quality makeup from a trusted brand.
+P0389,Action Figure 389,Toys,Nike,185.72,4.6,45,High-quality action figure from a trusted brand.
+P0390,Ball 390,Sports,Adidas,385.6,3.8,56,High-quality ball from a trusted brand.
+P0391,Rug 391,Home,Nike,204.01,4.0,10,High-quality rug from a trusted brand.
+P0392,Rug 392,Home,Apple,132.93,1.5,27,High-quality rug from a trusted brand.
+P0393,Novel 393,Books,Samsung,409.73,2.9,96,High-quality novel from a trusted brand.
+P0394,Rug 394,Home,Amazon,39.94,3.0,66,High-quality rug from a trusted brand.
+P0395,Action Figure 395,Toys,Nike,206.35,1.5,88,High-quality action figure from a trusted brand.
+P0396,Textbook 396,Books,Sony,333.25,2.8,37,High-quality textbook from a trusted brand.
+P0397,Moisturizer 397,Beauty,Samsung,367.94,1.5,40,High-quality moisturizer from a trusted brand.
+P0398,Jeans 398,Clothing,Apple,304.89,3.3,90,High-quality jeans from a trusted brand.
+P0399,Sofa 399,Home,Apple,89.64,3.7,3,High-quality sofa from a trusted brand.
+P0400,Headphones 400,Electronics,Sony,352.12,1.9,70,High-quality headphones from a trusted brand.
+P0401,Action Figure 401,Toys,Apple,58.31,1.5,23,High-quality action figure from a trusted brand.
+P0402,Biography 402,Books,Samsung,269.69,3.7,31,High-quality biography from a trusted brand.
+P0403,Doll 403,Toys,Samsung,94.32,4.5,98,High-quality doll from a trusted brand.
+P0404,Makeup 404,Beauty,Sony,192.06,3.5,38,High-quality makeup from a trusted brand.
+P0405,Action Figure 405,Toys,Microsoft,297.45,4.3,29,High-quality action figure from a trusted brand.
+P0406,Board Game 406,Toys,Samsung,318.75,4.3,17,High-quality board game from a trusted brand.
+P0407,Dress 407,Clothing,Google,471.03,1.5,57,High-quality dress from a trusted brand.
+P0408,Jeans 408,Clothing,Adidas,203.13,3.4,23,High-quality jeans from a trusted brand.
+P0409,Board Game 409,Toys,Adidas,217.1,5.0,29,High-quality board game from a trusted brand.
+P0410,Laptop 410,Electronics,Apple,83.08,4.1,93,High-quality laptop from a trusted brand.
+P0411,Novel 411,Books,Amazon,52.2,4.3,32,High-quality novel from a trusted brand.
+P0412,Self-Help 412,Books,Google,309.08,1.1,43,High-quality self-help from a trusted brand.
+P0413,Action Figure 413,Toys,Sony,102.75,2.8,37,High-quality action figure from a trusted brand.
+P0414,Racket 414,Sports,Apple,419.33,1.8,10,High-quality racket from a trusted brand.
+P0415,Chair 415,Home,Samsung,139.59,3.0,87,High-quality chair from a trusted brand.
+P0416,Action Figure 416,Toys,Nike,468.34,2.9,56,High-quality action figure from a trusted brand.
+P0417,Bike 417,Sports,Microsoft,434.48,1.7,95,High-quality bike from a trusted brand.
+P0418,Chair 418,Home,Google,244.38,1.1,21,High-quality chair from a trusted brand.
+P0419,Shoes 419,Sports,Samsung,148.85,4.3,38,High-quality shoes from a trusted brand.
+P0420,Dress 420,Clothing,Sony,90.05,1.7,91,High-quality dress from a trusted brand.
+P0421,Bike 421,Sports,Amazon,198.7,4.4,92,High-quality bike from a trusted brand.
+P0422,Cookbook 422,Books,Microsoft,142.6,1.8,46,High-quality cookbook from a trusted brand.
+P0423,Chair 423,Home,Adidas,22.65,3.2,15,High-quality chair from a trusted brand.
+P0424,Bike 424,Sports,Microsoft,108.9,2.0,70,High-quality bike from a trusted brand.
+P0425,Cleanser 425,Beauty,Apple,452.35,3.1,43,High-quality cleanser from a trusted brand.
+P0426,Laptop 426,Electronics,Sony,298.72,2.8,88,High-quality laptop from a trusted brand.
+P0427,Sweater 427,Clothing,Apple,72.2,1.5,77,High-quality sweater from a trusted brand.
+P0428,Headphones 428,Electronics,Apple,38.96,3.8,68,High-quality headphones from a trusted brand.
+P0429,Novel 429,Books,Samsung,464.75,1.4,27,High-quality novel from a trusted brand.
+P0430,Jacket 430,Clothing,Nike,93.24,1.2,55,High-quality jacket from a trusted brand.
+P0431,Novel 431,Books,Microsoft,329.96,3.3,67,High-quality novel from a trusted brand.
+P0432,Doll 432,Toys,Samsung,30.3,4.9,5,High-quality doll from a trusted brand.
+P0433,Haircare 433,Beauty,Adidas,93.06,1.2,81,High-quality haircare from a trusted brand.
+P0434,Cleanser 434,Beauty,Samsung,297.97,1.4,46,High-quality cleanser from a trusted brand.
+P0435,Perfume 435,Beauty,Google,224.16,3.5,54,High-quality perfume from a trusted brand.
+P0436,Cookbook 436,Books,Sony,169.21,3.7,13,High-quality cookbook from a trusted brand.
+P0437,Doll 437,Toys,Nike,250.04,3.5,42,High-quality doll from a trusted brand.
+P0438,Makeup 438,Beauty,Samsung,407.13,2.1,59,High-quality makeup from a trusted brand.
+P0439,Novel 439,Books,Sony,265.72,1.3,48,High-quality novel from a trusted brand.
+P0440,Racket 440,Sports,Sony,78.59,2.7,79,High-quality racket from a trusted brand.
+P0441,Doll 441,Toys,Amazon,264.61,5.0,15,High-quality doll from a trusted brand.
+P0442,Chair 442,Home,Nike,497.1,1.0,54,High-quality chair from a trusted brand.
+P0443,Haircare 443,Beauty,Samsung,454.45,5.0,64,High-quality haircare from a trusted brand.
+P0444,Board Game 444,Toys,Sony,337.92,2.9,22,High-quality board game from a trusted brand.
+P0445,Doll 445,Toys,Sony,181.43,2.0,20,High-quality doll from a trusted brand.
+P0446,Tablet 446,Electronics,Adidas,120.06,1.3,46,High-quality tablet from a trusted brand.
+P0447,Textbook 447,Books,Google,392.3,3.3,5,High-quality textbook from a trusted brand.
+P0448,Novel 448,Books,Adidas,288.02,4.2,89,High-quality novel from a trusted brand.
+P0449,Shoes 449,Sports,Apple,75.26,2.0,91,High-quality shoes from a trusted brand.
+P0450,Headphones 450,Electronics,Apple,99.55,2.3,40,High-quality headphones from a trusted brand.
+P0451,Board Game 451,Toys,Apple,128.86,1.4,74,High-quality board game from a trusted brand.
+P0452,Action Figure 452,Toys,Microsoft,73.01,3.3,96,High-quality action figure from a trusted brand.
+P0453,Textbook 453,Books,Microsoft,279.76,2.6,34,High-quality textbook from a trusted brand.
+P0454,Doll 454,Toys,Nike,145.01,3.0,97,High-quality doll from a trusted brand.
+P0455,Laptop 455,Electronics,Adidas,406.98,2.7,15,High-quality laptop from a trusted brand.
+P0456,Board Game 456,Toys,Apple,290.34,1.7,33,High-quality board game from a trusted brand.
+P0457,Table 457,Home,Samsung,223.64,3.4,20,High-quality table from a trusted brand.
+P0458,Shoes 458,Clothing,Microsoft,417.45,1.7,30,High-quality shoes from a trusted brand.
+P0459,Jeans 459,Clothing,Amazon,360.3,3.3,87,High-quality jeans from a trusted brand.
+P0460,Cushion 460,Home,Apple,306.37,2.5,39,High-quality cushion from a trusted brand.
+P0461,Smartwatch 461,Electronics,Apple,153.83,2.1,14,High-quality smartwatch from a trusted brand.
+P0462,Novel 462,Books,Nike,356.44,3.7,78,High-quality novel from a trusted brand.
+P0463,Jeans 463,Clothing,Adidas,466.55,5.0,73,High-quality jeans from a trusted brand.
+P0464,Ball 464,Sports,Microsoft,322.86,2.3,8,High-quality ball from a trusted brand.
+P0465,Doll 465,Toys,Sony,118.12,1.6,12,High-quality doll from a trusted brand.
+P0466,Cushion 466,Home,Nike,184.72,4.6,72,High-quality cushion from a trusted brand.
+P0467,Table 467,Home,Amazon,211.23,1.8,39,High-quality table from a trusted brand.
+P0468,Haircare 468,Beauty,Google,199.11,2.5,68,High-quality haircare from a trusted brand.
+P0469,Moisturizer 469,Beauty,Google,483.16,2.6,80,High-quality moisturizer from a trusted brand.
+P0470,Racket 470,Sports,Apple,367.36,3.3,69,High-quality racket from a trusted brand.
+P0471,Textbook 471,Books,Sony,219.46,3.6,63,High-quality textbook from a trusted brand.
+P0472,Bike 472,Sports,Amazon,208.61,2.1,61,High-quality bike from a trusted brand.
+P0473,Headphones 473,Electronics,Google,378.13,4.6,54,High-quality headphones from a trusted brand.
+P0474,Doll 474,Toys,Sony,478.58,2.5,82,High-quality doll from a trusted brand.
+P0475,Smartphone 475,Electronics,Microsoft,248.23,1.4,71,High-quality smartphone from a trusted brand.
+P0476,Sweater 476,Clothing,Microsoft,406.32,4.5,62,High-quality sweater from a trusted brand.
+P0477,Shoes 477,Sports,Google,430.04,4.1,24,High-quality shoes from a trusted brand.
+P0478,Puzzle 478,Toys,Samsung,473.06,3.7,24,High-quality puzzle from a trusted brand.
+P0479,Moisturizer 479,Beauty,Amazon,326.41,3.0,97,High-quality moisturizer from a trusted brand.
+P0480,Chair 480,Home,Sony,432.09,1.5,89,High-quality chair from a trusted brand.
+P0481,Bike 481,Sports,Microsoft,436.91,2.2,85,High-quality bike from a trusted brand.
+P0482,Novel 482,Books,Adidas,355.47,4.0,55,High-quality novel from a trusted brand.
+P0483,Puzzle 483,Toys,Sony,437.79,1.7,6,High-quality puzzle from a trusted brand.
+P0484,Novel 484,Books,Sony,116.68,1.4,86,High-quality novel from a trusted brand.
+P0485,Tablet 485,Electronics,Sony,341.56,3.5,62,High-quality tablet from a trusted brand.
+P0486,Cushion 486,Home,Apple,160.86,2.9,47,High-quality cushion from a trusted brand.
+P0487,Bike 487,Sports,Nike,467.59,2.6,13,High-quality bike from a trusted brand.
+P0488,Haircare 488,Beauty,Adidas,187.86,4.5,23,High-quality haircare from a trusted brand.
+P0489,Table 489,Home,Samsung,160.09,2.3,78,High-quality table from a trusted brand.
+P0490,Board Game 490,Toys,Google,432.62,1.9,78,High-quality board game from a trusted brand.
+P0491,Self-Help 491,Books,Apple,74.82,4.9,60,High-quality self-help from a trusted brand.
+P0492,Puzzle 492,Toys,Apple,118.54,1.2,78,High-quality puzzle from a trusted brand.
+P0493,Rug 493,Home,Apple,94.08,1.7,70,High-quality rug from a trusted brand.
+P0494,Shoes 494,Sports,Apple,77.8,4.9,53,High-quality shoes from a trusted brand.
+P0495,T-Shirt 495,Clothing,Adidas,334.94,3.4,92,High-quality t-shirt from a trusted brand.
+P0496,Cushion 496,Home,Adidas,394.68,1.8,15,High-quality cushion from a trusted brand.
+P0497,Jeans 497,Clothing,Microsoft,215.3,2.8,57,High-quality jeans from a trusted brand.
+P0498,Cleanser 498,Beauty,Nike,261.31,2.3,5,High-quality cleanser from a trusted brand.
+P0499,Smartphone 499,Electronics,Adidas,137.21,1.0,50,High-quality smartphone from a trusted brand.
+P0500,Smartwatch 500,Electronics,Microsoft,244.57,4.4,65,High-quality smartwatch from a trusted brand.
